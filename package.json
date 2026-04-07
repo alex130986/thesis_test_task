@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/alex130986/thesis_test_task.git"
@@ -18,11 +22,11 @@
   "homepage": "https://github.com/alex130986/thesis_test_task#readme",
   "devDependencies": {
     "@playwright/test": "^1.59.1",
-    "@types/node": "^25.5.2"
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
   },
   "dependencies": {
     "@duckduckgo/autoconsent": "^14.67.0",
-    "playwright-autoconsent": "^1.0.4",
-    "typescript": "^6.0.2"
+    "playwright-autoconsent": "^1.0.4"
   }
 }
